@@ -1,0 +1,10 @@
+*.pkl
+*.png
+*.csv
+*.json
+*.tfevents.*
+.DS_Store
+logs/
+tmp_trainer/
+.ipynb_checkpoints/
+*.log

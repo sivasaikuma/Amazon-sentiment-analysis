@@ -1,0 +1,6 @@
+vectorizer:
+  max_features: 5000
+  ngram_range: [1, 2]
+model:
+  type: LogisticRegression
+  max_iter: 500

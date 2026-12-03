@@ -1,0 +1,2 @@
+eval_loss,eval_model_preparation_time,eval_accuracy,eval_precision,eval_recall,eval_f1,eval_runtime,eval_samples_per_second,eval_steps_per_second
+0.1301773190498352,0.0016,0.9673175,0.9673175692681467,0.9673175,0.967317498788909,6433.0214,62.179,7.772
